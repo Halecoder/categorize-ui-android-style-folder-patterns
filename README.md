@@ -1,6 +1,6 @@
 # Categorize UI Showcase
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Halecoder/categorize-ui-android-style-folder-patterns)
 
 A visually stunning interactive showcase web application designed to demonstrate multiple UI patterns for displaying 'Folders with Categories' inside Dialogs and Modals. The application visualizes three distinct Android-inspired and modern mobile design styles: **Material List** (classic vertical hierarchy with ripple effects), **Visual Grid** (icon-centric card layouts), and **Modern Bottom Sheet** (slide-up drawers). Users interact via a central dashboard to trigger these view modes using mock file system data. Built with high-end visual polish, fluid Framer Motion animations, and responsive Dialogs (Desktop) / Drawers (Mobile).
 
@@ -94,7 +94,7 @@ Example interaction flow:
    bun cf-typegen
    ```
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Halecoder/categorize-ui-android-style-folder-patterns)
 
 For custom domains, KV storage, or Durable Objects, extend `worker/userRoutes.ts` following Hono patterns.
 
