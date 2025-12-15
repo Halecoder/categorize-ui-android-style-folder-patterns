@@ -1,21 +1,19 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { LayoutGrid, List, Smartphone, Folder as FolderIcon } from "lucide-react";
-import { Toaster, toast } from "sonner";
+import { Toaster } from "sonner";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { MaterialListDialog } from "@/components/patterns/MaterialListDialog";
 import { ModernGridDialog } from "@/components/patterns/ModernGridDialog";
 import { MobileDrawer } from "@/components/patterns/MobileDrawer";
-import { useIsMobile } from "@/hooks/use-mobile";
 import { mockData, FolderData } from "@/data/mockData";
 import { cn } from "@/lib/utils";
 type DialogType = "list" | "grid" | "sheet" | null;
 export function HomePage() {
   const [activeDialog, setActiveDialog] = useState<DialogType>(null);
   const [activeFolder, setActiveFolder] = useState<FolderData | null>(null);
-  const isMobile = useIsMobile();
   const openDialog = (dialog: DialogType, folder: FolderData) => {
     setActiveFolder(folder);
     setActiveDialog(dialog);
@@ -28,21 +26,21 @@ export function HomePage() {
     {
       type: "list" as DialogType,
       title: "Material List",
-      description: "A clean, list-based view inspired by system settings.",
+      description: "Nested accordion hierarchy for clear, structured navigation.",
       icon: List,
       color: "text-indigo-400",
     },
     {
       type: "grid" as DialogType,
       title: "Visual Grid",
-      description: "A card-based layout typical of modern file explorers.",
+      description: "Expandable subfolder cards for a visual, two-level selection.",
       icon: LayoutGrid,
       color: "text-purple-400",
     },
     {
       type: "sheet" as DialogType,
       title: "Modern Bottom Sheet",
-      description: "A mobile-first drawer that slides up from the bottom.",
+      description: "Collapsible indented lists, optimized for mobile touch interaction.",
       icon: Smartphone,
       color: "text-violet-400",
     },
@@ -69,7 +67,7 @@ export function HomePage() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground"
           >
-            An interactive showcase of modern UI patterns for displaying categorized folder data, inspired by Android design styles.
+            An interactive showcase of modern UI patterns for displaying nested folder data, inspired by Android design styles.
           </motion.p>
         </div>
         <div className="space-y-12 pb-24">
@@ -87,7 +85,7 @@ export function HomePage() {
                     {folder.name}
                   </CardTitle>
                   <CardDescription>
-                    Click a pattern below to see how its categories can be displayed.
+                    Click a pattern below to see how its two-level categories can be displayed.
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
@@ -112,7 +110,7 @@ export function HomePage() {
         </div>
       </main>
       <footer className="text-center py-8 text-muted-foreground/80">
-        <p>Built with ❤️ at Cloudflare</p>
+        <p>Built with ���️ at Cloudflare</p>
       </footer>
       <MaterialListDialog
         isOpen={activeDialog === "list"}
