@@ -1,0 +1,1 @@
+# categorize-ui-android-style-folder-patterns
